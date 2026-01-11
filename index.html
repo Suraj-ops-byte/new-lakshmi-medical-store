@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Lakshmi Medical Store</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f6f6;
+}
+header{
+    background:#00695c;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+}
+section{
+    padding:20px;
+    background:#fff;
+    margin:15px;
+    border-radius:8px;
+}
+h2{
+    color:#00695c;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+th,td{
+    border:1px solid #ccc;
+    padding:8px;
+}
+th{
+    background:#00695c;
+    color:#fff;
+}
+input, textarea, select, button{
+    width:100%;
+    padding:10px;
+    margin:6px 0;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+button{
+    background:#00695c;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+button:hover{
+    background:#004d40;
+}
+footer{
+    background:#00695c;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+.whatsapp-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 18px;
+    border-radius:50%;
+    font-size:20px;
+    text-decoration:none;
+}
+</style>
+
+<script>
+function sendOrder(){
+    let name = document.getElementById("oname").value;
+    let phone = document.getElementById("ophone").value;
+    let medicine = document.getElementById("omedicine").value;
+    let qty = document.getElementById("oqty").value;
+    let msg = Order Details:%0AName: ${name}%0APhone: ${phone}%0AMedicine: ${medicine}%0AQuantity: ${qty};
+    window.open(https://wa.me/91XXXXXXXXXX?text=${msg}, "_blank");
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>New Lakshmi Medical Store</h1>
+<p>Shamli Shamla Village, Tehsil UN, Distt. Shamli (UP)</p>
+<p>📞 +91 XXXXXXXXXX</p>
+</header>
+
+<section>
+<h2>About Us</h2>
+<p>
+New Lakshmi Medical Store is a trusted medical shop in Shamli Shamla Village.
+We provide genuine medicines, fast service and affordable prices.
+</p>
+</section>
+
+<section>
+<h2>Medicine Price List</h2>
+<table>
+<tr><th>Medicine</th><th>Pack</th><th>Price (₹)</th></tr>
+<tr><td>Paracetamol</td><td>500 mg (10 tab)</td><td>30</td></tr>
+<tr><td>Ibuprofen</td><td>400 mg (10 tab)</td><td>45</td></tr>
+<tr><td>Vitamin B Complex</td><td>1 strip</td><td>60</td></tr>
+<tr><td>Azithromycin</td><td>500 mg (3 tab)</td><td>75</td></tr>
+<tr><td>Calcium + D3</td><td>1 strip</td><td>90</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Order Medicines (WhatsApp)</h2>
+<input type="text" id="oname" placeholder="Your Name" required>
+<input type="tel" id="ophone" placeholder="Mobile Number" required>
+<input type="text" id="omedicine" placeholder="Medicine Name" required>
+<input type="number" id="oqty" placeholder="Quantity" required>
+<button onclick="sendOrder()">Place Order via WhatsApp</button>
+</section>
+
+<section>
+<h2>Contact Us</h2>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email">
+<input type="tel" placeholder="Mobile Number" required>
+<textarea placeholder="Your Message" rows="4"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<section>
+<h2>Find Us</h2>
+<a target="_blank"
+href="https://www.google.com/maps/search/?api=1&query=New+Lakshmi+Medical+Store+Shamli+Shamla+Village+Shamli+Uttar+Pradesh">
+📍 View Location on Google Maps
+</a>
+</section>
+
+<footer>
+<p>© 2026 New Lakshmi Medical Store</p>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a class="whatsapp-btn"
+href="https://wa.me/91XXXXXXXXXX"
+target="_blank">💬</a>
+
+</body>
+</html>
